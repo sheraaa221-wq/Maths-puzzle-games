@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.example.mathpuzzlegame" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/configuration/1.0">
+    <name>Math Puzzles Game</name>
+    <description>Math Puzzles Game for Android</description>
+    <author email="you@example.com" href="http://example.com">Your Name</author>
+    <content src="index.html" />
+    <access origin="*" />
+    <preference name="AndroidPersistentFileLocation" value="Compatibility" />
+    <preference name="LoadUrlTimeoutValue" value="60000" />
+    <platform name="android">
+        <preference name="android-minSdkVersion" value="19" />
+        <preference name="android-targetSdkVersion" value="30" />
+    </platform>
+</widget>
